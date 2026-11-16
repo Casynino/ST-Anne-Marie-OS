@@ -1,0 +1,2 @@
+first_name,middle_name,last_name,date_of_birth,gender,admission_no,admission_date,class,stream,nationality,religion,birth_certificate_no,previous_school,address,guardian_name,guardian_phone,guardian_relationship,guardian_email,guardian2_name,guardian2_phone,guardian2_relationship
+EXAMPLE - delete this row,,Child,15/03/2015,F,,05/01/2026,Standard IV,,Tanzanian,,,,"Mbezi Kimara",Parent Name,0700000000,Mother,,,,

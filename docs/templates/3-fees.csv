@@ -1,0 +1,3 @@
+fee_item,amount_tzs,applies_to_classes,paid_each,who_pays,notes
+EXAMPLE - delete this row,100000,Standard I; Standard II,Term,All students,Write ALL for every class; paid_each = Term or Year or Once
+HOW TO PAY (the text parents will see),,,,,"Type exactly what parents must do: bank name, account name, account number, mobile money numbers, and what to write as the payment reference"
